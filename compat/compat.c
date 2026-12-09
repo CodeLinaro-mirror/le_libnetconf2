@@ -18,6 +18,8 @@
 #define _QNX_SOURCE /* getpeereid */
 #define _GNU_SOURCE /* SO_PEERCRED */
 
+#define COMPAT_DEFINE /* weak definitions, see COMPAT_DECL */
+
 #include "compat.h"
 
 #include <errno.h>
